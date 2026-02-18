@@ -1,0 +1,19 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: TestDemo18Feb-1
+  description: Python app that displays time - named TestDemo18Feb-1
+  annotations:
+    github.com/project-slug: BackstageSSPPoC/TestDemo18Feb-1
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_SSP_PoC/TestDemo18Feb-1/main
+    argocd/app-name: testdemo18feb-1
+    # argocd/instance-name: default
+    backstage.io/kubernetes-id: TestDemo18Feb-1
+    backstage.io/kubernetes-namespace: default
+
+spec:
+  type: service
+  owner: development
+
+  lifecycle: experimental
